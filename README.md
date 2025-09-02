@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I’m Amro 👋
+I recently graduated with a BA in English & Linguistics from JUST University in Jordan. I’m passionate about applying my language background to technology, especially in:
+	•	Natural Language Processing (NLP)
+	•	Arabic text annotation & dataset creation
+	•	Linguistics applied to AI models
+	•	Data labeling and sentiment analysis
 
-<!--
-**amro-khair/amro-khair** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m currently:
+	•	📌 Learning Python & NLP tools step by step
+	•	📌 Building small projects (Arabic sentiment analysis, text classification, dataset annotation)
+	•	📌 Sharing my journey and portfolio here on GitHub
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always open to collaboration on Arabic NLP, annotation, or AI projects.
